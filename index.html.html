@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chytrá Kuchařka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1> Chytrá Kuchařka</h1>
+        <p>Zadej, co máš v lednici, nebo si vygeneruj nákupní lístek!</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="card">
+            <h2> Co máš v lednici?</h2>
+            <p class="subtitle">Zadej suroviny oddělené čárkou (např. mouka, mléko, vejce)</p>
+            <div class="input-group">
+                <input type="text" id="ingredients-input" placeholder="mouka, mléko, vejce...">
+                <button id="search-btn">Najít recept</button>
+            </div>
+            
+            <div id="recipes-output" class="results-container">
+                </div>
+        </section>
+
+        <section class="card">
+            <h2> Moje uložené recepty</h2>
+            <div id="saved-recipes-output" class="saved-container">
+                <p class="empty-message">Zatím nemáš uložené žádné recepty.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2> Generátor nákupního lístku</h2>
+            <p class="subtitle">Napiš název jídla a aplikace ti napíše, co nakoupit</p>
+            <div class="input-group">
+                <input type="text" id="shopping-input" placeholder="Např. Palačinky nebo Chleba ve vajíčku...">
+                <button id="shopping-btn">Vytvořit lístek</button>
+            </div>
+
+            <div id="shopping-list-output" class="shopping-list-container">
+                </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
